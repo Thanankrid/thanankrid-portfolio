@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "publishedAt": "2026-12-02T08:15:00.000Z",
+  "publishedAt": "2026-12-02T12:58:53.798Z",
   "adminPassHash": "84f684829449d3aa58609b0d1677c6fa6dd23e11130755e509d0e699dac98521",
   "profile": {
     "avatar": "/images/profile.jpg",
@@ -102,7 +102,6 @@
       "featured": true,
       "coverImage": "/images/projects/smart-bottle.jpg",
       "gallery": [
-        "/images/projects/smart-bottle.jpg",
         "/images/projects/smart-bottle-2.jpg",
         "/images/projects/smart-bottle-3.jpg",
         "/images/projects/smart-bottle-4.jpg",
@@ -114,8 +113,8 @@
         "/images/gallery/moment-52.jpg"
       ],
       "title": {
-        "en": "Smart Bottle Collection Machine",
-        "th": "ตู้รับขวดอัจฉริยะ (Smart Bottle Collection)"
+        "th": "ตู้รับขวดอัจฉริยะ (Smart Bottle Collection)",
+        "en": "Smart Bottle Collection Machine"
       },
       "subtitle": {
         "en": "Automated IoT recycling kiosk built with the local community",
