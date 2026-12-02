@@ -187,30 +187,13 @@ export const AdminModal: React.FC<AdminModalProps> = ({
     }
   };
 
-  const handleImageUpload = async (
+ const handleImageUpload = async (
     file: File | undefined,
     onDone: (dataUrl: string) => void,
   ) => {
     if (!file) return;
 
     let targetFile = file;
-    const lowerName = file.name.toLowerCase();
-
-    
-        const jpegBlob = Array.isArray(converted) ? converted[0] : converted;
-        const newName = file.name.replace(/\.(heic|heif)$/i, ".jpg");
-        targetFile = new File([jpegBlob], newName, { type: "image/jpeg" });
-      } catch (err) {
-        console.error("HEIC conversion error:", err);
-        onNotify(
-          t(
-            "แปลงไฟล์ .HEIC ไม่สำเร็จ กรุณาลองแปลงเป็น .JPG ก่อนอัปโหลดครับ",
-            "Failed to convert HEIC file. Please convert to JPG first.",
-          ),
-        );
-        return;
-      }
-    }
 
     try {
       const compressed = await compressImageFile(targetFile);
