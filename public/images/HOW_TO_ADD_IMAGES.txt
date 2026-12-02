@@ -1,0 +1,16 @@
+วางรูปภาพของคุณในโฟลเดอร์นี้ได้เลย (รองรับ .jpg, .png, .webp) หรืออัปโหลดผ่านหน้า Admin บนเว็บได้โดยตรง:
+
+1. รูปโปรไฟล์ (Hero):
+   public/images/profile.jpg
+
+2. รูปปกโปรเจกต์:
+   public/images/projects/smart-bottle.jpg
+   public/images/projects/smart-bottle-tv.jpg
+   public/images/projects/smart-pill-box.jpg
+   public/images/projects/ymid-hackathon.jpg
+   public/images/projects/pdpa-infographic.jpg
+   public/images/projects/smart-blind-stick.jpg
+   public/images/projects/netzero-infographic.jpg
+
+3. รูปกิจกรรม / รางวัล / เกียรติบัตร:
+   วางใน public/images/journey/ แล้วเข้าไปผูกผ่านหน้า Admin (หรือแก้ไขใน public/portfolio-data.json)
