@@ -196,17 +196,7 @@ export const AdminModal: React.FC<AdminModalProps> = ({
     let targetFile = file;
     const lowerName = file.name.toLowerCase();
 
-    // แปลงไฟล์ .HEIC / .HEIF จาก iPhone เป็น .JPG อัตโนมัติ
-    if (lowerName.endsWith(".heic") || lowerName.endsWith(".heif")) {
-      try {
-        onNotify(
-          t("กำลังแปลงไฟล์ .HEIC เป็น .JPG...", "Converting HEIC to JPG..."),
-        );
-        const converted = await heic2any({
-          blob: file,
-          toType: "image/jpeg",
-          quality: 0.9,
-        });
+    
         const jpegBlob = Array.isArray(converted) ? converted[0] : converted;
         const newName = file.name.replace(/\.(heic|heif)$/i, ".jpg");
         targetFile = new File([jpegBlob], newName, { type: "image/jpeg" });
